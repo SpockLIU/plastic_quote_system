@@ -1,0 +1,8 @@
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+$RECYCLE.BIN/
+~$*
+.DS_Store
